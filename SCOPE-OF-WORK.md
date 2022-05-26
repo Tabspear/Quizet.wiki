@@ -16,3 +16,5 @@ This app is designed to display questions and the user select answers and submit
 
 # F3- Congratulations page 
 1. should display score and congratulatory message, you passed or you failed.
+
+# F4- Add Javascript interactivity from F1-F3
