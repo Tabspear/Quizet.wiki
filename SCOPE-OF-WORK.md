@@ -12,7 +12,7 @@ This app is designed to display questions and the user select answers and submit
 1. Homepage*  Navbar(home, contact, troubleshoot)* Footer(share, social media, copyright 2022) *Name, subject, start.
 
 # F2- Questions page 
-1. Display the Name at the top of the page. * Question number, question and multi-choice * scores box at the top right that increments or decrements if the question is right * two buttons at the bottom of the page one that leads to previous and the one that leads to next * There should be a navigation that submits or cancels the test. Each should prompt an are you sure you want to cancel test?
+1. Display the Name at the top of the page. * Question number, question and multi-choice * scores box at the top right that increments or decrements if the question is right * two buttons at the bottom of the page one that leads to previous and the one that leads to next * There should be a navigation that submits or cancels the test. Each should prompt(modal) an are you sure you want to cancel test?
 
 # F3- Congratulations page 
 1. should display score and congratulatory message, you passed or you failed.
